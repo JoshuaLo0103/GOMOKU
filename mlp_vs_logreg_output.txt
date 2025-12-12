@@ -1,0 +1,11 @@
+=== GOMOKU AI BATTLE RESULTS ===
+Board Size: 15x15
+
+ROUND 1: LogReg (Black) vs MLP (White) | LogReg Wins: 0 | MLP Wins: 100 | Draws: 0
+ROUND 2: MLP (Black) vs LogReg (White) | MLP Wins: 100 | LogReg Wins: 0 | Draws: 0
+ROUND 3: MLP (Black) vs MLP (White)       | Black Wins: 100 | White Wins: 0 | Draws: 0
+
+=== FINAL SUMMARY (200 Games) ===
+LogReg Total Wins: 0 (0.0%)
+MLP Total Wins:    200 (100.0%)
+Draws:             0
